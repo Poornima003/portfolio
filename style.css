@@ -674,17 +674,40 @@ span {
 
 @media (max-width: 617px){
 
+    .skills-wrapper{
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:4rem;
+    }
+
+    .skill-showcase{
+        position:relative;
+        justify-content:center;
+    }
+
     .skill-card{
-        width: 260px;
-        height: 260px;
+        width:260px;
+        height:260px;
     }
 
-    #skill-icon{
-        font-size: 10rem;
+    .skill-nav{
+        position:absolute;
+        top:50%;
+        transform:translateY(-50%);
+        z-index:10;
     }
 
-    #skill-name{
-        font-size: 2.2rem;
+    #prev-skill{
+        left:0;
+    }
+
+    #next-skill{
+        right:0;
+    }
+
+    #skill-image{
+        width:140px;
+        height:140px;
     }
 }
 #skill-image{
